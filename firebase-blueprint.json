@@ -1,0 +1,70 @@
+{
+  "collections": [
+    {
+      "name": "admins",
+      "documentSchema": {
+        "cpf": "string",
+        "nome": "string",
+        "email": "string",
+        "senhaAcesso": "string",
+        "createdAt": "string"
+      },
+      "rules": [
+        "read: if true;",
+        "write: if true;"
+      ]
+    },
+    {
+      "name": "clients",
+      "documentSchema": {
+        "id": "string",
+        "email": "string",
+        "nome": "string",
+        "empresa": "string",
+        "senhaAcesso": "string",
+        "createdAt": "string"
+      },
+      "rules": [
+        "read: if true;",
+        "write: if true;"
+      ]
+    },
+    {
+      "name": "drivers",
+      "documentSchema": {
+        "cpf": "string",
+        "nomeCompleto": "string",
+        "placa": "string",
+        "telefone": "string",
+        "base": "string",
+        "senhaAcesso": "string",
+        "createdAt": "string",
+        "pendingMessage": "string?"
+      },
+      "rules": [
+        "read: if true;",
+        "write: if true;"
+      ]
+    },
+    {
+      "name": "checkpoints",
+      "documentSchema": {
+        "id": "string",
+        "driverCpf": "string",
+        "driverNome": "string",
+        "driverPlaca": "string",
+        "base": "string",
+        "type": "string",
+        "timestamp": "string",
+        "km": "number",
+        "photoBase64": "string",
+        "secondDeparture": "boolean?",
+        "location": "map?"
+      },
+      "rules": [
+        "read: if true;",
+        "write: if true;"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "FiveLog Checkpoint",
+  "description": "Sistema de checkpoint para motoristas e monitoramento de base da FiveLog.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

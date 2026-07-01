@@ -1,0 +1,18 @@
+rules_version = '2';
+// Test rules
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /admins/{adminId} {
+      allow read, write: if true;
+    }
+    match /clients/{clientId} {
+      allow read, write: if true;
+    }
+    match /drivers/{driverId} {
+      allow read, write: if true;
+    }
+    match /checkpoints/{checkpointId} {
+      allow read, write: if true;
+    }
+  }
+}
